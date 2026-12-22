@@ -2,8 +2,6 @@
   <img src="https://media.giphy.com/media/IhO5Kk5sPEOPshs4n4/giphy.gif" width="35%" alt="Coding animation">
 </p>
 
-<h1 align="center">Hi there, I'm Yashwanth K B 👋</h1>
-
 <p align="center">
   <strong>Computer Science Engineering Student · Aspiring Software & Web Developer</strong><br>
   Bengaluru, Karnataka, India
