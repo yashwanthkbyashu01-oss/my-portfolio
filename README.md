@@ -1,6 +1,4 @@
-<p align="center">
-  <img src="https://media.giphy.com/media/IhO5Kk5sPEOPshs4n4/giphy.gif" width="35%" alt="Coding animation">
-</p>
+<h1 align="center">Hi there, I'm Yashwanth K B 👋</h1>
 
 <p align="center">
   <strong>Computer Science Engineering Student · Aspiring Software & Web Developer</strong><br>
@@ -13,7 +11,7 @@
   </a>
 </p>
 
-<!---line break--->
+<!---line break-->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 <!---line break--->
 
